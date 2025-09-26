@@ -3,17 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Viện Kiểm Sát AI - Trợ lý pháp lý số hóa với Chatbot AI 24/7, tra cứu văn bản pháp luật và tin tức VKS cập nhật liên tục.">
-    <title>Viện Kiểm Sát AI - Trợ lý pháp lý số hóa</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- SEO cơ bản -->
+    <title>Viện Kiểm Sát AI - Trợ lý pháp lý số hóa 24/7</title>
+    <meta name="description" content="Viện Kiểm Sát AI cung cấp trợ lý pháp lý AI 24/7, tra cứu văn bản pháp luật, tin tức VKS cập nhật liên tục và tư vấn pháp lý thông minh.">
+    <meta name="keywords" content="Viện Kiểm Sát, AI pháp lý, chatbot pháp luật, tra cứu văn bản, tin tức VKS, trợ lý pháp lý 24/7">
+    <meta name="author" content="Viện Kiểm Sát AI">
+    
+    <!-- Social Media / Open Graph -->
+    <meta property="og:title" content="Viện Kiểm Sát AI - Trợ lý pháp lý số hóa 24/7">
+    <meta property="og:description" content="Trợ lý pháp lý AI 24/7 giúp tra cứu văn bản pháp luật, cập nhật tin tức VKS và tư vấn pháp lý thông minh.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://việnkiemsat.ai">
+    <meta property="og:image" content="./seo/banner.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Viện Kiểm Sát AI - Trợ lý pháp lý số hóa 24/7">
+    <meta name="twitter:description" content="Trợ lý pháp lý AI 24/7 giúp tra cứu văn bản pháp luật, cập nhật tin tức VKS và tư vấn pháp lý thông minh.">
+    <meta name="twitter:image" content="./seo/banner.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="./seo/favicon.ico" type="image/x-icon">
+
+    <!-- Fonts & Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        primary: '#006bd8', // Updated primary color
+                        primary: '#006bd8',
                         'primary-dark': '#0053a6',
                         'primary-light': '#3390ff',
                         secondary: '#0284c7',
@@ -32,81 +56,30 @@
             }
         }
     </script>
+
+    <!-- Custom Styles -->
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-        }
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
 
-        .gradient-bg {
-            background: linear-gradient(135deg, #0284c7 0%, #006bd8 35%, #3390ff 70%, #0284c7 100%);
-        }
-
-        .glass-effect {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-        }
-
-        .card-hover {
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .card-hover:hover {
-            transform: translateY(-8px) scale(1.02);
-            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
-        }
-
-        .fade-in-up {
-            animation: fadeInUp 0.8s ease-out forwards;
-            opacity: 0;
-            transform: translateY(30px);
-        }
-
+        .gradient-bg { background: linear-gradient(135deg, #0284c7 0%, #006bd8 35%, #3390ff 70%, #0284c7 100%); }
+        .glass-effect { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.2); }
+        .card-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 25px 50px rgba(0,0,0,0.15); }
+        .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; opacity: 0; transform: translateY(30px); }
         .fade-in-up.delay-100 { animation-delay: 0.1s; }
         .fade-in-up.delay-200 { animation-delay: 0.2s; }
         .fade-in-up.delay-300 { animation-delay: 0.3s; }
         .fade-in-up.delay-400 { animation-delay: 0.4s; }
-
-        @keyframes fadeInUp {
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .floating {
-            animation: floating 6s ease-in-out infinite;
-        }
-
-        @keyframes floating {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-20px); }
-        }
-
-        .glow-effect {
-            box-shadow: 0 0 20px rgba(0, 107, 216, 0.3);
-        }
-
-        .text-gradient {
-            background: linear-gradient(135deg, #0284c7, #006bd8);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .app-mockup {
-            background: linear-gradient(145deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-
-        .hero-pattern {
-            background-image: radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
-                              radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
-        }
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+        .floating { animation: floating 6s ease-in-out infinite; }
+        @keyframes floating { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+        .glow-effect { box-shadow: 0 0 20px rgba(0, 107, 216, 0.3); }
+        .text-gradient { background: linear-gradient(135deg, #0284c7, #006bd8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .app-mockup { background: linear-gradient(145deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1)); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .hero-pattern { background-image: radial-gradient(circle at 25% 25%, rgba(255,255,255,0.1) 0%, transparent 50%), radial-gradient(circle at 75% 75%, rgba(255,255,255,0.1) 0%, transparent 50%); }
     </style>
 </head>
+
 <body class="bg-gray-50 text-gray-900">
     <!-- Navigation -->
     <nav class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200/50">
@@ -476,7 +449,7 @@
                     </div>
                     <h3 class="text-xl font-bold text-gray-900 mb-2">ThS. Lê Hồng Khoan</h3>
                     <p class="text-sm text-accent font-semibold mb-3">Cố vấn pháp lý cao cấp</p>
-                    <p class="text-sm text-gray-600 leading-relaxed">Viện trưởng VKSND khu vực 14, Đắk Lắk với kinh nghiệm chuyên môn sâu rộng</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">Chuyên gia pháp lý với hơn 20 năm kinh nghiệm trong ngành kiểm sát, am hiểu sâu rộng về pháp luật và thực tiễn tố tụng</p>
                 </div>
 
                 <div class="text-center card-hover bg-white p-8 rounded-3xl shadow-lg border border-gray-100 group">
@@ -490,7 +463,7 @@
                     </div>
                     <h3 class="text-xl font-bold text-gray-900 mb-2">ThS. Phạm Ba Duy</h3>
                     <p class="text-sm text-primary-light font-semibold mb-3">Cố vấn pháp lý cao cấp</p>
-                    <p class="text-sm text-gray-600 leading-relaxed">Kiểm sát viên cao cấp, VKSND tối cao với chuyên môn vững chắc</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">Chuyên gia pháp lý giàu kinh nghiệm, hơn 20 năm gắn bó với ngành kiểm sát, có nền tảng chuyên môn vững chắc và uy tín trong giới pháp luật</p>
                 </div>
             </div>
         </div>
